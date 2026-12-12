@@ -198,7 +198,26 @@ document.addEventListener("DOMContentLoaded", () => {
     revealEls.forEach((el) => el.classList.add("is-in"));
   }
 
-  // 7. Certificate PDF check & View Certificate modal
+  // 7. Certificate category filter & View Certificate modal
+  const filterBtns = document.querySelectorAll(".filter-btn");
+  const certCards = document.querySelectorAll(".cert-card");
+
+  if (filterBtns.length && certCards.length) {
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter || "all";
+
+        filterBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+
+        certCards.forEach((card) => {
+          const match = filter === "all" || card.dataset.category === filter;
+          card.hidden = !match;
+        });
+      });
+    });
+  }
+
   const certModal = document.getElementById("certModal");
   const certModalTitle = document.getElementById("certModalTitle");
   const certModalProvider = document.getElementById("certModalProvider");
@@ -223,23 +242,33 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  document.querySelectorAll(".cert-card[data-pdf]").forEach((card) => {
+  certCards.forEach((card) => {
     const pdfPath = card.getAttribute("data-pdf");
+    const imagePath = card.getAttribute("data-image");
     const viewBtn = card.querySelector(".cert-view-btn");
 
-    if (viewBtn && pdfPath && certModal && certModalBody) {
+    if (viewBtn && (pdfPath || imagePath) && certModal && certModalBody) {
       viewBtn.addEventListener("click", () => {
         const title = card.querySelector("h3")?.textContent || "Certificate";
         const provider = card.querySelector(".cert-provider")?.textContent || "";
         if (certModalTitle) certModalTitle.textContent = title;
         if (certModalProvider) certModalProvider.textContent = provider;
 
-        certModalBody.innerHTML = `
-          <iframe src="${pdfPath}#view=FitH" class="cert-modal-pdf" title="${title}"></iframe>
-          <a href="${pdfPath}" target="_blank" rel="noopener noreferrer" class="cert-modal-footer-link">
-            Open Original PDF in New Tab ↗
-          </a>
-        `;
+        if (pdfPath) {
+          certModalBody.innerHTML = `
+            <iframe src="${pdfPath}#view=FitH" class="cert-modal-pdf" title="${title}"></iframe>
+            <a href="${pdfPath}" target="_blank" rel="noopener noreferrer" class="cert-modal-footer-link">
+              Open Original PDF in New Tab ↗
+            </a>
+          `;
+        } else if (imagePath) {
+          certModalBody.innerHTML = `
+            <img src="${imagePath}" alt="${title}" class="cert-modal-img" />
+            <a href="${imagePath}" target="_blank" rel="noopener noreferrer" class="cert-modal-footer-link">
+              Open Full Image in New Tab ↗
+            </a>
+          `;
+        }
 
         certModal.hidden = false;
         document.body.style.overflow = "hidden";

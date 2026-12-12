@@ -684,39 +684,31 @@
         <div class="section-header-inline reveal">
           <div>
             <span class="section-index">06 / CERTIFICATES</span>
-            <h2>Verified <em class="serif-italic">certificates</em> &amp; documents.</h2>
+            <h2>Verified <em class="serif-italic">certificates</em> &amp; achievements.</h2>
           </div>
-          <span class="section-year">PDF Documents</span>
+
+          <div class="cert-filters" role="tablist" aria-label="Filter certificates">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="tech">Tech &amp; Space</button>
+            <button type="button" class="filter-btn" data-filter="sports">Sports</button>
+          </div>
         </div>
 
         <div class="certificates-grid" id="certificatesGrid">
+          <!-- 1. Google Cloud Career Launchpad PDF -->
           <article
             class="cert-card reveal"
+            data-category="tech"
             data-pdf="assets/certificates/google-cloud-genai-leader.pdf"
           >
             <div class="cert-meta">
               <span class="cert-provider">Google Cloud Learning Services</span>
-              <span class="cert-type">Issued 25 Mar 2026</span>
+              <span class="cert-type">25 Mar 2026</span>
             </div>
             <h3>Google Cloud Career Launchpad — Generative AI Leader track</h3>
             <p>
-              Completed all courses and labs in the Generative AI Leader track, covering AI fundamentals, prompt
-              engineering, large language models, and responsible AI practices.
+              Completed all courses and labs in the Generative AI Leader track. Certificate ID: Am7thqrO · Never expires.
             </p>
-            <dl class="cert-details">
-              <div>
-                <dt>Certificate ID</dt>
-                <dd>Am7thqrO</dd>
-              </div>
-              <div>
-                <dt>Expiration</dt>
-                <dd>Never expires</dd>
-              </div>
-              <div>
-                <dt>Issued by</dt>
-                <dd>Erin Rifkin, Managing Director</dd>
-              </div>
-            </dl>
             <div class="cert-pdf-slot">
               <iframe
                 src="assets/certificates/google-cloud-genai-leader.pdf#toolbar=0&navpanes=0&view=FitH"
@@ -726,10 +718,7 @@
               ></iframe>
             </div>
             <div class="cert-actions">
-              <button
-                type="button"
-                class="btn btn-outline btn-sm cert-view-btn"
-              >
+              <button type="button" class="btn btn-outline btn-sm cert-view-btn">
                 View Certificate
               </button>
               <a
@@ -739,6 +728,201 @@
                 class="cert-pdf-link"
               >
                 Open PDF ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Ozone Space & ISRO -->
+          <article
+            class="cert-card reveal"
+            data-category="tech"
+            data-image="assets/certificates/ozone-space-isro.jpg"
+            style="--delay: 60ms"
+          >
+            <div class="cert-meta">
+              <span class="cert-provider">Ozone Space · ISRO</span>
+              <span class="cert-type">26 Sep 2026</span>
+            </div>
+            <h3>Moonlight Meets Saturn — Certificate of Achievement</h3>
+            <p>
+              Recognized for active contribution as an Ozonite to the stargazing event at Rajasthan International Centre,
+              in association with Indian Space Research Organisation.
+            </p>
+            <div class="cert-thumb-wrap">
+              <img
+                src="assets/certificates/ozone-space-isro.jpg"
+                alt="Ozone Space and ISRO Moonlight Meets Saturn Certificate of Achievement"
+                class="cert-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn btn-outline btn-sm cert-view-btn">
+                View Certificate
+              </button>
+              <a
+                href="assets/certificates/ozone-space-isro.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-pdf-link"
+              >
+                Open Image ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Jaipuria 14th National Sports Meet — 1st Position -->
+          <article
+            class="cert-card reveal"
+            data-category="sports"
+            data-image="assets/certificates/jaipuria-national-basketball-1st.jpg"
+            style="--delay: 120ms"
+          >
+            <div class="cert-meta">
+              <span class="cert-provider">Jaipuria Institute of Management</span>
+              <span class="cert-type">09–10 Oct 2026</span>
+            </div>
+            <h3>14th National Sports Meet — 1st Position in Basketball</h3>
+            <p>
+              Certificate of Excellence for securing 1st Position in Basketball Girls representing Poornima University at
+              Jaipuria Institute of Management, Jaipur.
+            </p>
+            <div class="cert-thumb-wrap">
+              <img
+                src="assets/certificates/jaipuria-national-basketball-1st.jpg"
+                alt="14th National Sports Meet 1st Position Basketball Certificate of Excellence"
+                class="cert-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn btn-outline btn-sm cert-view-btn">
+                View Certificate
+              </button>
+              <a
+                href="assets/certificates/jaipuria-national-basketball-1st.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-pdf-link"
+              >
+                Open Image ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. GIT Vanquish Inter College Sports Tournament — Winner -->
+          <article
+            class="cert-card reveal"
+            data-category="sports"
+            data-image="assets/certificates/git-vanquish-winner.jpg"
+            style="--delay: 180ms"
+          >
+            <div class="cert-meta">
+              <span class="cert-provider">Global Institute of Technology, Jaipur</span>
+              <span class="cert-type">11–14 Dec 2025</span>
+            </div>
+            <h3>Vanquish Inter College Sports Tournament — Winner</h3>
+            <p>
+              Certificate of Recognition for securing Winner position representing Poornima University in the
+              2025–26 Inter College Sports Tournament at GIT, Jaipur.
+            </p>
+            <div class="cert-thumb-wrap">
+              <img
+                src="assets/certificates/git-vanquish-winner.jpg"
+                alt="GIT Vanquish Inter College Sports Tournament Winner Certificate"
+                class="cert-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn btn-outline btn-sm cert-view-btn">
+                View Certificate
+              </button>
+              <a
+                href="assets/certificates/git-vanquish-winner.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-pdf-link"
+              >
+                Open Image ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Poornima University Panthers Basketball League 1.0 — 1st Position -->
+          <article
+            class="cert-card reveal"
+            data-category="sports"
+            data-image="assets/certificates/poornima-panthers-1st.jpg"
+            style="--delay: 240ms"
+          >
+            <div class="cert-meta">
+              <span class="cert-provider">Poornima University</span>
+              <span class="cert-type">2025–2026</span>
+            </div>
+            <h3>Panthers Basketball League 1.0 — 1st Position</h3>
+            <p>
+              Certificate of Achievement presented for securing 1st Position in Panthers Basketball League 1.0 held at
+              Poornima University during session 2025–2026.
+            </p>
+            <div class="cert-thumb-wrap">
+              <img
+                src="assets/certificates/poornima-panthers-1st.jpg"
+                alt="Poornima University Panthers Basketball League 1st Position Certificate"
+                class="cert-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn btn-outline btn-sm cert-view-btn">
+                View Certificate
+              </button>
+              <a
+                href="assets/certificates/poornima-panthers-1st.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-pdf-link"
+              >
+                Open Image ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Poornima University Panthers Basketball League 1.0 — Participation -->
+          <article
+            class="cert-card reveal"
+            data-category="sports"
+            data-image="assets/certificates/poornima-panthers-participation.jpg"
+            style="--delay: 300ms"
+          >
+            <div class="cert-meta">
+              <span class="cert-provider">Poornima University</span>
+              <span class="cert-type">2025–2026</span>
+            </div>
+            <h3>Panthers Basketball League 1.0 — Participation</h3>
+            <p>
+              Certificate of Participation awarded for competing in Panthers Basketball League 1.0 held at Poornima
+              University during session 2025–2026.
+            </p>
+            <div class="cert-thumb-wrap">
+              <img
+                src="assets/certificates/poornima-panthers-participation.jpg"
+                alt="Poornima University Panthers Basketball League Participation Certificate"
+                class="cert-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn btn-outline btn-sm cert-view-btn">
+                View Certificate
+              </button>
+              <a
+                href="assets/certificates/poornima-panthers-participation.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-pdf-link"
+              >
+                Open Image ↗
               </a>
             </div>
           </article>
