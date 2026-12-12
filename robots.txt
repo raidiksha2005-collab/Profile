@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dikshaprofile.raidiksha2005.workers.dev/sitemap.xml
