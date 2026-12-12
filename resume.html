@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diksha Kumari — Modern Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f4f2ec;
+      --paper: #ffffff;
+      --ink: #161614;
+      --ink-secondary: #4e4c45;
+      --ink-muted: #78756b;
+      --accent: #1d3b8b;
+      --border: #e5e1d8;
+      --soft: #f9f8f4;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Instrument Serif", Georgia, serif;
+      --font-mono: "JetBrains Mono", monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.58rem 1.15rem;
+      border-radius: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .tool-btn-primary {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper);
+    }
+
+    .tool-btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .sheet {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: clamp(1.75rem, 4vw, 3rem);
+      box-shadow: 0 12px 34px rgba(22, 22, 20, 0.05);
+    }
+
+    /* Resume Header */
+    .resume-header {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1.35rem;
+      align-items: center;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .resume-avatar {
+      width: 84px;
+      height: 98px;
+      border-radius: 10px;
+      object-fit: cover;
+      object-position: 52% 18%;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .name-block h1 {
+      margin: 0 0 0.25rem;
+      font-size: clamp(2.2rem, 4.2vw, 3rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .name-block h1 span {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    .headline {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .contact-col {
+      text-align: right;
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      display: grid;
+      gap: 0.22rem;
+    }
+
+    .contact-col a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-col a:hover {
+      color: var(--accent);
+    }
+
+    /* Layout */
+    .resume-grid {
+      display: grid;
+      grid-template-columns: 0.36fr 0.64fr;
+      gap: 2.25rem;
+      margin-top: 1.75rem;
+    }
+
+    .section-block + .section-block {
+      margin-top: 1.65rem;
+    }
+
+    .section-title {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-text {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .skill-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.32rem;
+    }
+
+    .skill-list li {
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 0.24rem 0;
+      border-bottom: 1px dashed var(--border);
+      color: var(--ink);
+    }
+
+    .skill-list li:last-child {
+      border-bottom: none;
+    }
+
+    .lang-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      padding: 0.3rem 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .lang-row:last-child { border-bottom: none; }
+    .lang-row span { color: var(--ink-muted); }
+
+    /* Main Column Entries */
+    .entry + .entry {
+      margin-top: 1.15rem;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .entry-date {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    .entry-sub {
+      margin: 0.12rem 0 0.35rem;
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .entry-bullets {
+      margin: 0.3rem 0 0;
+      padding-left: 1.1rem;
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+      display: grid;
+      gap: 0.25rem;
+    }
+
+    .cert-item {
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+      margin-bottom: 0.65rem;
+    }
+
+    .cert-item strong {
+      color: var(--ink);
+    }
+
+    @media (max-width: 720px) {
+      .resume-header,
+      .resume-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-col {
+        text-align: left;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 0.35in;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        border: none;
+        box-shadow: none;
+        padding: 0.35in 0.45in;
+        max-width: none;
+      }
+
+      a {
+        color: inherit !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="tool-btn">← Back to Portfolio</a>
+    <button type="button" class="tool-btn tool-btn-primary" onclick="window.print()">
+      Print / Save as PDF ⎙
+    </button>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-header">
+      <img
+        src="assets/profile.jpg"
+        alt="Diksha Kumari"
+        class="resume-avatar"
+        onerror="this.style.display='none'"
+      />
+      <div class="name-block">
+        <h1>Diksha <span>Kumari</span></h1>
+        <p class="headline">BCA — Artificial Intelligence &amp; Machine Learning with SAS</p>
+      </div>
+
+      <div class="contact-col">
+        <a href="tel:+917727846135">+91 7727846135</a>
+        <a href="mailto:raidiksha2005@gmail.com">raidiksha2005@gmail.com</a>
+        <span>Beawar / Jaipur, Rajasthan, India</span>
+        <a href="https://linkedin.com/in/diksha-kumari" target="_blank" rel="noopener noreferrer">
+          linkedin.com/in/diksha-kumari
+        </a>
+      </div>
+    </header>
+
+    <div class="resume-grid">
+      <!-- Left Rail -->
+      <aside>
+        <section class="section-block">
+          <h2 class="section-title">Profile</h2>
+          <p class="profile-text">
+            Motivated BCA AI &amp; ML student with strong interest in AI, data analytics, and emerging technologies.
+            Experienced in leadership roles as Class Representative and former Head Girl. Skilled in public speaking,
+            project management, teamwork, and presentation delivery. Seeking internship opportunities to apply
+            technical and leadership skills.
+          </p>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-title">Technical &amp; Core Skills</h2>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>C / HTML</li>
+            <li>AI &amp; ML Fundamentals</li>
+            <li>SAS Analytics</li>
+            <li>Google Cloud Gen AI</li>
+            <li>Public Speaking</li>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Project Management</li>
+          </ul>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-title">Languages</h2>
+          <div class="lang-row">
+            <strong>English</strong>
+            <span>Proficient</span>
+          </div>
+          <div class="lang-row">
+            <strong>Hindi</strong>
+            <span>Native / Fluent</span>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-title">Activities &amp; Interests</h2>
+          <p class="profile-text">
+            Basketball player with multiple participation and achievement certificates. Dance enthusiast with
+            certificates in competitions and events. Active participant in sports and cultural activities.
+          </p>
+        </section>
+      </aside>
+
+      <!-- Main Column -->
+      <div>
+        <section class="section-block">
+          <h2 class="section-title">Education</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title">Poornima University, Jaipur</h3>
+              <span class="entry-date">2025 – Present</span>
+            </div>
+            <p class="entry-sub">BCA — Artificial Intelligence &amp; Machine Learning with SAS</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title">Lawrence and Mayo Public School, Ajmer</h3>
+              <span class="entry-date">Class XII</span>
+            </div>
+            <p class="entry-sub">Senior Secondary Education</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title">Central Academy Senior Secondary School, Beawar</h3>
+              <span class="entry-date">Class X</span>
+            </div>
+            <p class="entry-sub">Secondary Education</p>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-title">Projects &amp; Leadership Experience</h2>
+
+          <div class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title">SmartScan Project</h3>
+              <span class="entry-date">2025</span>
+            </div>
+            <p class="entry-sub">A Triple-Lock Biometric Geofenced &amp; Time-Synchronized Attendance Framework</p>
+            <ul class="entry-bullets">
+              <li>Designed a smart attendance solution integrating biometric authentication, geofencing, and synchronized time verification.</li>
+              <li>Focused on improving attendance accuracy and reducing proxy attendance through triple-lock validation.</li>
+              <li>Collaborated with team members across planning, development, and presentation delivery.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title">Poornima University — Class Representative</h3>
+              <span class="entry-date">2025 – Present</span>
+            </div>
+            <ul class="entry-bullets">
+              <li>Represent student concerns and coordinate communication between faculty and students.</li>
+              <li>Assist in organizing academic and co-curricular activities.</li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry-head">
+              <h3 class="entry-title">Lawrence and Mayo Public School, Ajmer — Head Girl</h3>
+              <span class="entry-date">2019 – 2020</span>
+            </div>
+            <ul class="entry-bullets">
+              <li>Led student activities and school events while coordinating with teachers and student teams.</li>
+              <li>Developed strong leadership, public speaking, and communication skills.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-title">Certifications</h2>
+          <div class="cert-item">
+            <strong>Google Cloud — Generative AI Leader Track:</strong> Completed modules on AI fundamentals, prompt
+            engineering, large language models, and responsible AI practices through Google Cloud Career Launchpad.
+          </div>
+          <div class="cert-item">
+            <strong>NPTEL &amp; SAS:</strong> NPTEL Certification · SAS – 3 Digital Badges · Additional Academic and Technical Certifications.
+          </div>
+          <div class="cert-item">
+            <strong>Verified Credly Badges:</strong>
+            <a href="https://www.credly.com/badges/e87a2dcf-5cb2-431e-b9ee-cebe46daab45" target="_blank" rel="noopener noreferrer">1</a> ·
+            <a href="https://www.credly.com/badges/6f3575ec-c211-4fa7-afbc-a9c6c8701bcd" target="_blank" rel="noopener noreferrer">2</a> ·
+            <a href="https://www.credly.com/badges/1432bc7c-3ce0-45ae-864f-003fec713d90" target="_blank" rel="noopener noreferrer">3</a> ·
+            <a href="https://www.credly.com/badges/b54d1cf2-d2e2-4636-9834-b8b97c13cd81" target="_blank" rel="noopener noreferrer">4</a> ·
+            <a href="https://www.credly.com/badges/152b5017-86f4-4e5f-9940-9657d5275b43" target="_blank" rel="noopener noreferrer">5</a> ·
+            <a href="https://www.credly.com/badges/cd4cd2c4-316b-4207-b35f-e9deac8e86e1" target="_blank" rel="noopener noreferrer">6</a> ·
+            <a href="https://www.credly.com/badges/ed2c4748-5116-41c8-a2e6-a491bffc50a5" target="_blank" rel="noopener noreferrer">7</a> ·
+            <a href="https://www.credly.com/badges/8970a6b2-401d-4953-9157-c4b1b9990612" target="_blank" rel="noopener noreferrer">8</a> ·
+            <a href="https://www.credly.com/badges/3b4a7ab9-139c-4cde-84f6-22fc72968da2" target="_blank" rel="noopener noreferrer">9</a> ·
+            <a href="https://www.credly.com/badges/71b55f32-93a2-47e9-92f6-6a2d7cceb507" target="_blank" rel="noopener noreferrer">10 ↗</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+

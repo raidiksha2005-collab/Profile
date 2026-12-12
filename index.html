@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diksha Kumari — BCA AI &amp; ML Portfolio</title>
+  <meta
+    name="description"
+    content="Personalized portfolio of Diksha Kumari — BCA Artificial Intelligence & Machine Learning student, Class Representative, SAS & Google Cloud Gen AI learner."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Diksha Kumari Home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-name">Diksha Kumari</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#project">Project</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#badges">Badges</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-socials" aria-label="Social Profiles">
+          <a
+            href="https://linkedin.com/in/diksha-kumari"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-link"
+            aria-label="LinkedIn Profile"
+            title="LinkedIn"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+          <a
+            href="https://github.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-icon-link"
+            aria-label="GitHub Profile"
+            title="GitHub"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+            </svg>
+          </a>
+        </div>
+        <a href="resume.html" class="btn btn-outline btn-sm">Resume ↗</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#about">About</a>
+      <a href="#project">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#badges">Badges</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.html" class="mobile-resume-link">Open Printable Resume ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-kicker">Seeking AI, ML &amp; Data Analytics Internships · Jaipur &amp; Beawar</p>
+
+          <h1 class="hero-title">
+            Building thoughtful
+            <em class="serif-italic">AI &amp; data-driven</em>
+            solutions with clarity and leadership.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Diksha Kumari</strong>, a BCA student specializing in
+            <strong>Artificial Intelligence &amp; Machine Learning with SAS</strong> at Poornima University.
+            I bridge technical fundamentals in Python, analytics, and Generative AI with hands-on student leadership.
+          </p>
+
+          <div class="hero-cta">
+            <a href="resume.html" class="btn btn-primary">View Modern Resume</a>
+            <a href="#project" class="btn btn-ghost">Explore SmartScan Project ↓</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Degree</span>
+              <span class="meta-value">BCA · AI &amp; ML, 2025–Present</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Current Role</span>
+              <span class="meta-value">Class Representative</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Beawar / Jaipur, Rajasthan</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" style="--delay: 120ms">
+          <div class="portrait-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Diksha Kumari"
+              class="portrait-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="portrait-fallback" aria-label="Diksha Kumari monogram">
+              <span class="fallback-monogram">DK</span>
+              <span class="fallback-caption">Add <code>assets/profile.jpg</code> to display your photo</span>
+            </div>
+          </div>
+
+          <div class="hero-card-body">
+            <div class="card-header-row">
+              <div>
+                <h2 class="card-name">Diksha Kumari</h2>
+                <p class="card-role">AI &amp; ML Undergraduate</p>
+              </div>
+              <span class="card-track">SAS Track</span>
+            </div>
+
+            <ul class="quick-links">
+              <li>
+                <a href="mailto:raidiksha2005@gmail.com">
+                  <span class="ql-label">Email</span>
+                  <span class="ql-val">raidiksha2005@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/diksha-kumari" target="_blank" rel="noopener noreferrer">
+                  <span class="ql-label ql-with-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                    </svg>
+                    LinkedIn
+                  </span>
+                  <span class="ql-val">in/diksha-kumari ↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                  <span class="ql-label ql-with-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                    </svg>
+                    GitHub
+                  </span>
+                  <span class="ql-val">GitHub Profile ↗</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Editorial Focus Strip -->
+    <div class="focus-ribbon" aria-label="Core Focus Areas">
+      <div class="container focus-ribbon-inner">
+        <span>Python</span>
+        <span class="ribbon-dot" aria-hidden="true">·</span>
+        <span>AI &amp; Machine Learning</span>
+        <span class="ribbon-dot" aria-hidden="true">·</span>
+        <span>SAS Analytics</span>
+        <span class="ribbon-dot" aria-hidden="true">·</span>
+        <span>Google Cloud Gen AI</span>
+        <span class="ribbon-dot" aria-hidden="true">·</span>
+        <span>SmartScan Architecture</span>
+        <span class="ribbon-dot" aria-hidden="true">·</span>
+        <span>Public Speaking &amp; Leadership</span>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container split-layout">
+        <div class="section-heading reveal">
+          <span class="section-index">01 / PROFILE</span>
+          <h2>Curiosity meets <em class="serif-italic">structured</em> execution.</h2>
+        </div>
+
+        <div class="about-body reveal" style="--delay: 80ms">
+          <p class="lead-text">
+            I am a motivated BCA AI &amp; ML undergraduate with a strong foundation in artificial intelligence,
+            data analytics, and emerging technologies.
+          </p>
+          <p>
+            Beyond technical coursework, I thrive where technology meets people. Serving as Class Representative at
+            Poornima University—and previously as Head Girl at Lawrence and Mayo Public School—has sharpened my
+            skills in public speaking, project management, teamwork, and clear presentation delivery.
+          </p>
+
+          <div class="highlight-strip">
+            <div class="stat-item">
+              <span class="stat-num">10</span>
+              <span class="stat-label">Verified Credly Badges</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">Gen AI</span>
+              <span class="stat-label">Google Cloud Track</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">2x</span>
+              <span class="stat-label">Student Leadership Roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section class="section" id="project">
+      <div class="container">
+        <div class="section-header-inline reveal">
+          <div>
+            <span class="section-index">02 / FEATURED PROJECT</span>
+            <h2>SmartScan <em class="serif-italic">Attendance Framework</em></h2>
+          </div>
+          <span class="section-year">2025</span>
+        </div>
+
+        <article class="project-showcase reveal" style="--delay: 80ms">
+          <div class="project-info">
+            <p class="project-kicker">A Triple-Lock Biometric, Geofenced &amp; Time-Synchronized Attendance Framework</p>
+            <p class="project-desc">
+              Designed a smart attendance solution to improve attendance accuracy and eliminate proxy attendance in
+              academic environments. Collaborated across planning, system design, development, and presentation
+              delivery to unify three independent verification layers into one seamless check-in flow.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Integrated biometric fingerprint validation as the primary identity lock.</li>
+              <li>Added geofencing boundaries to confirm physical classroom presence.</li>
+              <li>Enforced synchronized time-window verification to prevent delayed or spoofed check-ins.</li>
+            </ul>
+
+            <p class="project-tags">
+              Biometric Auth · Geofencing · Time-Sync Security · Team Collaboration · System Architecture
+            </p>
+          </div>
+
+          <div class="triple-lock-panel" aria-label="Interactive Triple-Lock Security Breakdown">
+            <div class="panel-label">TRIPLE-LOCK VALIDATION FLOW</div>
+            <div class="lock-tabs" role="tablist">
+              <button class="lock-tab is-active" role="tab" aria-selected="true" data-lock="0">
+                <span class="lock-step">01</span>
+                <span>Biometric</span>
+              </button>
+              <button class="lock-tab" role="tab" aria-selected="false" data-lock="1">
+                <span class="lock-step">02</span>
+                <span>Geofence</span>
+              </button>
+              <button class="lock-tab" role="tab" aria-selected="false" data-lock="2">
+                <span class="lock-step">03</span>
+                <span>Time-Sync</span>
+              </button>
+            </div>
+
+            <div class="lock-detail" id="lockDetail">
+              <div class="lock-badge">LOCK 01 · IDENTITY</div>
+              <h3>Biometric Fingerprint Verification</h3>
+              <p>
+                Confirms the student’s physical identity using device-level biometric authentication, stopping
+                credential sharing or proxy sign-ins at the first checkpoint.
+              </p>
+              <div class="lock-status">
+                <span>Check Status:</span>
+                <strong>Identity Authenticated ✓</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">03 / CAPABILITIES</span>
+          <h2>Technical toolkit &amp; <em class="serif-italic">human</em> strengths.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card reveal">
+            <span class="bento-kicker">Programming &amp; Web</span>
+            <h3>Core Foundations</h3>
+            <ul class="skill-pills">
+              <li>Python</li>
+              <li>C Programming</li>
+              <li>HTML5</li>
+            </ul>
+            <p class="bento-note">
+              Writing clean foundational logic, structured markup, and analytical scripts for academic and AI workflows.
+            </p>
+          </div>
+
+          <div class="bento-card reveal" style="--delay: 80ms">
+            <span class="bento-kicker">AI &amp; Analytics</span>
+            <h3>Data &amp; Emerging Tech</h3>
+            <ul class="skill-pills">
+              <li>AI &amp; ML Fundamentals</li>
+              <li>SAS Analytics</li>
+              <li>Google Cloud Gen AI</li>
+              <li>Prompt Engineering</li>
+            </ul>
+            <p class="bento-note">
+              Grounded in LLM concepts, responsible AI practices, and data-driven analytical modeling with SAS.
+            </p>
+          </div>
+
+          <div class="bento-card reveal" style="--delay: 160ms">
+            <span class="bento-kicker">Leadership &amp; Delivery</span>
+            <h3>Communication &amp; Strategy</h3>
+            <ul class="skill-pills">
+              <li>Public Speaking</li>
+              <li>Project Management</li>
+              <li>Teamwork</li>
+              <li>Communication</li>
+              <li>Presentation Delivery</li>
+            </ul>
+            <p class="bento-note">
+              Proven ability to coordinate faculty, peers, and cross-functional student teams under live event and project timelines.
+            </p>
+          </div>
+
+          <div class="bento-card bento-compact reveal" style="--delay: 240ms">
+            <span class="bento-kicker">Languages</span>
+            <h3>Fluent Communication</h3>
+            <div class="lang-list">
+              <div class="lang-item">
+                <strong>English</strong>
+                <span>Academic &amp; Professional</span>
+              </div>
+              <div class="lang-item">
+                <strong>Hindi</strong>
+                <span>Native / Fluent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey: Education & Leadership -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">04 / EDUCATION &amp; LEADERSHIP</span>
+          <h2>Academic path &amp; <em class="serif-italic">campus</em> impact.</h2>
+        </div>
+
+        <div class="journey-grid">
+          <!-- Education Column -->
+          <div class="timeline-col reveal">
+            <h3 class="col-title">Education</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">2025 – Present</span>
+                <h4>Poornima University, Jaipur</h4>
+                <p class="timeline-sub">BCA — Artificial Intelligence &amp; Machine Learning with SAS</p>
+                <p class="timeline-desc">
+                  Pursuing undergraduate studies focused on AI, machine learning foundations, and SAS analytics.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Class XII</span>
+                <h4>Lawrence and Mayo Public School, Ajmer</h4>
+                <p class="timeline-sub">Senior Secondary Education</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Class X</span>
+                <h4>Central Academy Senior Secondary School, Beawar</h4>
+                <p class="timeline-sub">Secondary Education</p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Leadership Column -->
+          <div class="timeline-col reveal" style="--delay: 100ms">
+            <h3 class="col-title">Leadership Experience</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">2025 – Present</span>
+                <h4>Class Representative</h4>
+                <p class="timeline-sub">Poornima University</p>
+                <p class="timeline-desc">
+                  Represent student concerns, bridge communication between faculty and peers, and assist in organizing
+                  academic and co-curricular initiatives.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2019 – 2020</span>
+                <h4>Head Girl</h4>
+                <p class="timeline-sub">Lawrence and Mayo Public School, Ajmer</p>
+                <p class="timeline-desc">
+                  Led school-wide student activities and events, coordinated closely with teachers and student councils,
+                  and built strong leadership and public-speaking skills.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Badges Section -->
+    <section class="section section-alt" id="badges">
+      <div class="container">
+        <div class="section-header-inline reveal">
+          <div>
+            <span class="section-index">05 / DIGITAL BADGES</span>
+            <h2>Verified <em class="serif-italic">Credly</em> badges.</h2>
+          </div>
+          <span class="section-year">10 Verified Badges</span>
+        </div>
+
+        <div class="badges-grid">
+          <div class="badge-slot reveal">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="e87a2dcf-5cb2-431e-b9ee-cebe46daab45"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/e87a2dcf-5cb2-431e-b9ee-cebe46daab45"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 40ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="6f3575ec-c211-4fa7-afbc-a9c6c8701bcd"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/6f3575ec-c211-4fa7-afbc-a9c6c8701bcd"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 80ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="1432bc7c-3ce0-45ae-864f-003fec713d90"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/1432bc7c-3ce0-45ae-864f-003fec713d90"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 120ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="b54d1cf2-d2e2-4636-9834-b8b97c13cd81"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/b54d1cf2-d2e2-4636-9834-b8b97c13cd81"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 160ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="152b5017-86f4-4e5f-9940-9657d5275b43"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/152b5017-86f4-4e5f-9940-9657d5275b43"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 200ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="cd4cd2c4-316b-4207-b35f-e9deac8e86e1"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/cd4cd2c4-316b-4207-b35f-e9deac8e86e1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 240ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="ed2c4748-5116-41c8-a2e6-a491bffc50a5"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/ed2c4748-5116-41c8-a2e6-a491bffc50a5"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 280ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="8970a6b2-401d-4953-9157-c4b1b9990612"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/8970a6b2-401d-4953-9157-c4b1b9990612"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 320ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="3b4a7ab9-139c-4cde-84f6-22fc72968da2"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/3b4a7ab9-139c-4cde-84f6-22fc72968da2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+
+          <div class="badge-slot reveal" style="--delay: 360ms">
+            <div
+              data-iframe-width="150"
+              data-iframe-height="270"
+              data-share-badge-id="71b55f32-93a2-47e9-92f6-6a2d7cceb507"
+              data-share-badge-host="https://www.credly.com"
+            ></div>
+            <a
+              href="https://www.credly.com/badges/71b55f32-93a2-47e9-92f6-6a2d7cceb507"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="badge-verify-link"
+            >
+              View on Credly ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-header-inline reveal">
+          <div>
+            <span class="section-index">06 / CERTIFICATES</span>
+            <h2>Verified <em class="serif-italic">certificates</em> &amp; documents.</h2>
+          </div>
+          <span class="section-year">PDF Documents</span>
+        </div>
+
+        <div class="certificates-grid" id="certificatesGrid">
+          <!-- Add real certificate PDF cards here once PDF files are placed in assets/certificates/ -->
+        </div>
+
+        <p class="cert-empty-note reveal">
+          Place your certificate PDFs inside <code>assets/certificates/</code> (or share them here) to display live PDF previews.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-intro reveal">
+          <span class="section-index">07 / GET IN TOUCH</span>
+          <h2>Let’s connect for <em class="serif-italic">internships</em> &amp; collaborations.</h2>
+          <p>
+            Available for AI &amp; ML, data analytics, and student tech collaborations. Reach out directly via email
+            or LinkedIn.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-chip">
+              <div>
+                <span class="chip-label">Email</span>
+                <a href="mailto:raidiksha2005@gmail.com" class="chip-val">raidiksha2005@gmail.com</a>
+              </div>
+              <button class="copy-btn" data-copy="raidiksha2005@gmail.com" type="button">Copy</button>
+            </div>
+
+            <div class="contact-chip">
+              <div class="chip-with-icon">
+                <svg class="chip-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                </svg>
+                <div>
+                  <span class="chip-label">LinkedIn</span>
+                  <a
+                    href="https://linkedin.com/in/diksha-kumari"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="chip-val"
+                  >
+                    linkedin.com/in/diksha-kumari ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-chip">
+              <div class="chip-with-icon">
+                <svg class="chip-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                </svg>
+                <div>
+                  <span class="chip-label">GitHub</span>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="chip-val"
+                  >
+                    GitHub Profile ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-chip">
+              <div>
+                <span class="chip-label">Location</span>
+                <span class="chip-val">Beawar &amp; Jaipur, Rajasthan, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" style="--delay: 100ms">
+          <h3>Send a Quick Message</h3>
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="e.g., Hiring Manager" required />
+          </label>
+          <label>
+            <span>Your Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>Subject</span>
+            <input type="text" name="subject" placeholder="Internship Opportunity / Collaboration" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full" id="contactSubmit">Send Message →</button>
+          <p class="form-note">Direct inquiries are delivered to Diksha Kumari.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="Diksha Kumari Home">
+            <span class="brand-mark">DK</span>
+            <span class="brand-name">Diksha Kumari</span>
+          </a>
+          <p class="footer-bio">
+            BCA Artificial Intelligence &amp; Machine Learning undergraduate at Poornima University, Jaipur. Combining
+            AI &amp; SAS analytics fundamentals with student leadership.
+          </p>
+          <div class="footer-socials" aria-label="Social Links">
+            <a
+              href="https://linkedin.com/in/diksha-kumari"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-link"
+              aria-label="LinkedIn Profile"
+              title="LinkedIn"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+            </a>
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-link"
+              aria-label="GitHub Profile"
+              title="GitHub"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">SmartScan Project</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#badges">Digital Badges</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-nav">
+            <li><a href="resume.html">Printable Modern Resume ↗</a></li>
+            <li><a href="mailto:raidiksha2005@gmail.com">raidiksha2005@gmail.com</a></li>
+            <li>
+              <a href="https://linkedin.com/in/diksha-kumari" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/diksha-kumari ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                GitHub Profile ↗
+              </a>
+            </li>
+            <li><span>Beawar &amp; Jaipur, Rajasthan</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="yearNow">2026</span> Diksha Kumari · All rights reserved</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+  <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+</body>
+</html>
+
